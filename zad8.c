@@ -1,7 +1,7 @@
 /*
-Napisati program koji omoguÊava rad s binarnim stablom pretraûivanja. Treba
-omoguÊiti unoöenje novog elementa u stablo, ispis elemenata (inorder, preorder, postorder i
-level order), brisanje i pronalaûenje nekog elementa.
+Napisati program koji omogu√¶ava rad s binarnim stablom pretra≈æivanja. Treba
+omogu√¶iti uno≈°enje novog elementa u stablo, ispis elemenata (inorder, preorder, postorder i
+level order), brisanje i pronala≈æenje nekog elementa.
 */
 
 #define _CRT_SECURE_NO_WARNINGS
@@ -125,7 +125,7 @@ TreePosition search(int x, TreePosition root)
 }
 
 
-// kao za ispis sadrzaja direktorija
+/
 // 1. ispis cvora, 2. rekurzivni ispis lijevog djeteta, 3. rekurzivni ispis desnog djeteta
 int printPreorder(TreePosition root, int level)
 {
@@ -158,7 +158,7 @@ int printInorder(TreePosition root, int level)
 }
 
 
-// obrnuto od ispisa direktorija
+
 // 1. rekurzivni ispis lijevog djeteta, 2. rekurzivni ispis desnog djeteta, 3. ispis cvora
 int printPostorder(TreePosition root, int level)
 {
@@ -251,7 +251,7 @@ TreePosition deleteElement(TreePosition root, int x)
 	if (x < root->data) root->left = deleteElement(root->left, x);
 	else if (x > root->data) root->right = deleteElement(root->right, x);
 
-	// Element pronaen
+	// Element prona√∞en
 	// Ima dvoje djece
 	else if (root->left != NULL && root->right != NULL) {
 		TreePosition minInRight = findMin(root->right);
